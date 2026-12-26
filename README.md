@@ -2,7 +2,7 @@
 
 CatMathLabs is a distributed, remote research lab working on algorithms for distributed networks, with a focus on network applications for enterprise systems, media delivery, high-volume data transfer, and intelligent networks, while addressing challenges related to artificial intelligence, security, and ethics.
 
-## What the heck is CatMath?
+## What the Heck is CatMath?
 
 Meet Proofy, our Principal Cat Prover (PCP) and proud leader of the Cat Team, consisting of Proofy, Defi, and Theo.
 
@@ -12,6 +12,12 @@ Whenever cats seem to do something scientifically impossible, we call it CatMath
 
 And now, with all that in mind, let the hunt begin! — Meow! —
 
+## Contact & Social Media
+- Website: [https://catmathlabs.de/](https://catmathlabs.de/)
+- Email: collaborations@catmathlabs.de
+- LinkedIn: [https://www.linkedin.com/company/catmathlabs](https://www.linkedin.com/company/catmathlabs)
+- Mastodon: [https://mathstodon.xyz/@CatMathLabs](https://mathstodon.xyz/@CatMathLabs)
+- HackerNoon: [https://hackernoon.com/u/catmathlabs](https://hackernoon.com/u/catmathlabs)
 
 ## Repositories
 
