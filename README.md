@@ -16,5 +16,5 @@ And now, with all that in mind, let the hunt begin! — Meow! —
 ## Repositories
 
 ### By Lab Members
-- Samdney's: Lab Website Template (Pelican Edition)
+- Samdney's: Lab Website Template (Pelican Edition)  
   [https://github.com/Samdney/lab-website-template-pelican](https://github.com/Samdney/lab-website-template-pelican)
